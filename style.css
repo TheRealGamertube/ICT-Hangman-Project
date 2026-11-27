@@ -1,0 +1,130 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: gray;
+}
+
+.container {
+    display: flex;
+    align-items: flex-end;
+    gap: 50px;
+    width: 100%;
+    max-width: 850px;
+    padding: 50px 40px;
+    background: white;
+    border-radius: 10px;
+}
+
+.hangman-box img {
+    width: 100%;
+    max-width: 270px;
+}
+
+.hangman-box h1 {
+    margin-top: 20px;
+    font-size: 1.4rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.game-box {
+    flex: 1;
+    text-align: center;
+}
+
+.Word-Display {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    list-style: none;
+}
+
+.Word-Display .letter {
+    width: 28px;
+    height: 40px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-bottom: 3px solid black;
+}
+
+.Word-Display .letter.guessed {
+    border-color: transparent;
+    margin: -40px 0 35px;
+}
+
+.game-box h4 {
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.Guesses b {
+    color: red;
+}
+
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 40px;
+}
+
+.keyboard button,
+.play-again {
+    padding: 8px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    background: #5E63BA;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.keyboard button {
+    width: calc(100% / 9 - 5px);
+}
+
+.keyboard button:hover,
+.play-again:hover {
+    background: #8286c9;
+}
+
+/* Game over modal */
+.game-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.65);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.game-modal.show {
+    opacity: 2;
+    pointer-events: auto;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 10px;
+}
+
+.modal-content img {
+    width: 120px;
+}
+
+.modal-content p {
+    margin-bottom: 20px;
+}
